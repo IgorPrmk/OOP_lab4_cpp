@@ -1,0 +1,5 @@
+sasdasf
+Indoor|test|10
+Indoor|asdjb|123
+Outdoor|dsakdnm|123|-12|15
+Total: $256

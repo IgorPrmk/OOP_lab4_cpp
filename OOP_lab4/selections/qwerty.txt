@@ -1,0 +1,5 @@
+qwerty
+Indoor|test1|0
+Outdoor|test3|13|1|6
+Outdoor|test2|10.99|-10|10
+Total: $23.99
